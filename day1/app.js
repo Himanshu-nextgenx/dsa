@@ -30,3 +30,17 @@
 // // to avoid this we can use brackets
 
 // console.log(" sum of 10 and 20 is " + (a+b)) // it prints sum of 10 and 20 is 30 because of brackets it performs addition first then concatenation
+
+// let age = Number(prompt("Enter your age"));
+
+// console.log(age, typeof(age))
+
+// swapping the variables 
+let a = 10;
+let b = 20;
+
+let c = a; 
+a=b;
+b=c;
+
+console.log(a,b)
